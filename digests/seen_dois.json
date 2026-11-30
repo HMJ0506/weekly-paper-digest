@@ -29,6 +29,51 @@
   "journal": "Advanced Materials",
   "title": "Interface Reconstruction Reviving Dead Na Enables 3,800-Cycle Ah-Level Anode-Free Sodium Batteries"
  },
+ "10.1002/adma.75711": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Ni-Embedded Carbon Fibers Enable Synergistic Confinement and Catalytic Conversion of Iodine Species for Zn-I 2 Batteries"
+ },
+ "10.1002/adma.75821": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Nonpolar Micro-Environment-Induced Solvation Field Engineering Enables 600 Wh Kg -1 High-Voltage Lithium Metal Pouch Cells"
+ },
+ "10.1002/adma.75827": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Interface Engineering to Unlock Multi-Electron S n+ /S 2- Redox Reaction and High Lithium Anode Utilization"
+ },
+ "10.1002/adma.75835": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Interfacial Electronic-Structural Coupling Suppresses Jahn-Teller Instability in NASICON Cathode Casting Long Cycling Life"
+ },
+ "10.1002/adma.75850": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Deciphering the Electron-Donating Effect in Cosolvent Chemistry to Engineer Weak Interactions for High-Performance Aqueous Potassium-Ion Batteries"
+ },
+ "10.1002/adma.75860": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Novel Fluorinated Amino-Ester Electrolyte With Host-Guest Solvation Enables High-Voltage and Thermally Safe Lithium-Metal Batteries"
+ },
+ "10.1002/adma.75872": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Synergistic Water-Deficient Inner Helmholtz Plane and Asymmetric Dual-Site Nonmetal Catalysts Enable Stable Ah-Level Aqueous Zn-I 2 Batteries at Elevated Temperatures"
+ },
+ "10.1002/adma.75873": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Hydroxide Transport in Organic Cation Tethered Anodes for Ionomer Free Electrolysis"
+ },
+ "10.1002/adma.75927": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Materials",
+  "title": "Self-Assembled Ag-Decorated ZIF-L/rGO Host With Fast Zn 2+ Kinetics for Dendrite-Free Zn Anodes Under Dwell-Fatigue Conditions"
+ },
  "10.1002/aenm.71351": {
   "digest_date": "2026-09-03",
   "journal": "Advanced Energy Materials",
@@ -104,10 +149,140 @@
   "journal": "Advanced Energy Materials",
   "title": "Synergistic Gradient Interphase Engineering for Ultra-Stable and High-Rate Quasi-Solid-State Sodium Metal Batteries"
  },
+ "10.1002/aenm.71844": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Operando Pressure Monitoring, EIS, and X-Ray Imaging of Solid-State Sodium-Sulfur Batteries - Insights into Chemo-Mechanical Degradation Mechanisms"
+ },
+ "10.1002/aenm.71847": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Synergistic Interfacial and Subsurface Stabilization of O3-Type Na-Ni-Fe-Mn-O Cathodes through Integrated Zr Modification"
+ },
+ "10.1002/aenm.71851": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Ion-Pair Decoupler Tunes Solvation Chemistry for Room-Temperature Polymer Electrolytes With Built-In Flame Retardancy"
+ },
+ "10.1002/aenm.71853": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Al/F Co-Doped Sulfide Electrolyte for Durable All-Solid-State Lithium-Organic Batteries"
+ },
+ "10.1002/aenm.71854": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Investigation of Structure-Property-Performance Relationships of Binders in Graphitic Negative Electrodes for Lithium Ion Batteries on the Example of Systematically Modified Xanthan"
+ },
+ "10.1002/aenm.71856": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "SEI Evolution on Siloxene Anodes in Solid and Liquid Electrolytes via an Ion-Sieving/Electron-Conducting Interfacial Layer"
+ },
+ "10.1002/aenm.71857": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Function-Decoupled Dual-Anion Doping via Site-Preferential Regulation Enables High-Performance Lithium Argyrodite Electrolytes"
+ },
+ "10.1002/aenm.71862": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "N-Doped Coral Carbon for Synergistic Iodine Anchoring in High-Capacity and Long-Life Aqueous Zinc-Iodine Batteries"
+ },
+ "10.1002/aenm.71865": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Synergistic Interface Lubrication and Anion Anchoring in a Composite Solid-State Electrolyte for Dendrite-Free and Wide-Temperature Zinc Metal Batteries"
+ },
+ "10.1002/aenm.71866": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Direct Solar Storage and On-Demand Power via Threshold-Matched Silicon Photovoltaics and Dual-Ion Batteries"
+ },
+ "10.1002/aenm.71871": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Ion-Pair Mediation Enables Low-Viscosity, Nonflammable Ternary Hybrid Electrolytes for High-Voltage Aqueous Zinc Metal Batteries"
+ },
+ "10.1002/aenm.71878": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Boundary Interphases in Solid-State Batteries: From Structural Defects to Design Elements"
+ },
+ "10.1002/aenm.71880": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "In Situ Formation of Inorganic-Rich Interphase via SiO 2 Additive for High-Performance Sodium Metal Batteries"
+ },
+ "10.1002/aenm.71883": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Cyanoethyl Cellulose-Mediated Polymer Electrolyte With Fast Li + Transport and Stable Interface for Long-Cycle Solid-State Lithium Metal Batteries"
+ },
+ "10.1002/aenm.71886": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Interphasial Li + Flux Engineering via Anchoring Vertically Oriented Fluorinated Covalent Organic Frameworks Toward Long-Cycling Li-Metal Batteries"
+ },
+ "10.1002/aenm.71891": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Carbon Corrosion in Electrochemical Energy Storage Systems: The Hidden Barrier to Long-Term Stability"
+ },
+ "10.1002/aenm.71892": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Unlocking Fast and Durable Li + Transport Beyond Polymer Segmental Dynamics for High-Rate and Long-Life Lithium Metal Batteries"
+ },
+ "10.1002/aenm.71897": {
+  "digest_date": "2026-11-30",
+  "journal": "Advanced Energy Materials",
+  "title": "Dissociation-Migration Trade-Off in Gel Polymer Electrolytes Enables Extreme-Condition Lithium Metal Batteries"
+ },
+ "10.1016/j.joule.2026.102747": {
+  "digest_date": "2026-11-30",
+  "journal": "Joule",
+  "title": "Localization of micron-scale lithium polysulfide-rich phases causes anode heterogeneity in lean-electrolyte lithium-sulfur batteries"
+ },
  "10.1021/acsenergylett.6c01960": {
   "digest_date": "2026-09-03",
   "journal": "ACS Energy Letters",
   "title": "Direct Operando Quantification of Sodium Transport and Speciation in Hard Carbon Anodes"
+ },
+ "10.1021/acsenergylett.6c02373": {
+  "digest_date": "2026-11-30",
+  "journal": "ACS Energy Letters",
+  "title": "Localized High-Concentration Electrolyte with Nonfluorinated Diluent for Wide-Temperature Sodium-Ion Batteries"
+ },
+ "10.1021/acsenergylett.6c02416": {
+  "digest_date": "2026-11-30",
+  "journal": "ACS Energy Letters",
+  "title": "Prestripping Protocol for Reconciling Lithium Dissolution and Galvanic Corrosion in Anode-Free Batteries"
+ },
+ "10.1021/acsenergylett.6c02642": {
+  "digest_date": "2026-11-30",
+  "journal": "ACS Energy Letters",
+  "title": "Functionalized Interface Engineering of Cellulose-Based Electrolytes for Safety and Long-Life Li-Metal Batteries"
+ },
+ "10.1021/acsenergylett.6c02739": {
+  "digest_date": "2026-11-30",
+  "journal": "ACS Energy Letters",
+  "title": "Differentiable Solvation Shell Model for Rational Electrolyte Design"
+ },
+ "10.1021/acsenergylett.6c02770": {
+  "digest_date": "2026-11-30",
+  "journal": "ACS Energy Letters",
+  "title": "Rethinking Creep in Solid-State Batteries: From a Chemo-mechanical Liability to a Design Parameter"
+ },
+ "10.1021/acsenergylett.6c02793": {
+  "digest_date": "2026-11-30",
+  "journal": "ACS Energy Letters",
+  "title": "Liquid Metal Interlayers Enable Zero-Pressure Sulfide Solid Electrolyte Lithium Batteries"
+ },
+ "10.1021/acsenergylett.6c02869": {
+  "digest_date": "2026-11-30",
+  "journal": "ACS Energy Letters",
+  "title": "Internal Stress Effects on Electrode Stability in Coin Cells with Different Assembly Configurations"
  },
  "10.1021/jacs.6c06025": {
   "digest_date": "2026-09-03",
@@ -144,6 +319,31 @@
   "journal": "JACS",
   "title": "Moderately Solvated Electrolyte Enabling Fast Charging of a Lithium-Ion Battery at Low Temperature"
  },
+ "10.1021/jacs.6c12939": {
+  "digest_date": "2026-11-30",
+  "journal": "JACS",
+  "title": "Data-Driven Electrolyte Design by Electrotopological State Descriptors for Na-Ion Batteries with Minimal Solid-Electrolyte Interphase Dissolution"
+ },
+ "10.1021/jacs.6c17386": {
+  "digest_date": "2026-11-30",
+  "journal": "JACS",
+  "title": "Dynamic Li+/Na+-Exchanging Interphase Stabilizes High-Voltage Ni-Rich Cathodes for 557 Wh kg-1 Lithium Batteries"
+ },
+ "10.1021/jacs.6c18427": {
+  "digest_date": "2026-11-30",
+  "journal": "JACS",
+  "title": "Hexafluoroisopropanol-Regulated Interfacial Engineering for Rapid Electrochemical Hydrogen Storage of Pyridine"
+ },
+ "10.1021/jacs.6c19016": {
+  "digest_date": "2026-11-30",
+  "journal": "JACS",
+  "title": "Cathode Surface Reconfiguration via Solvent Chemistry for Durable All-Solid-State Lithium Batteries"
+ },
+ "10.1021/jacs.6c21804": {
+  "digest_date": "2026-11-30",
+  "journal": "JACS",
+  "title": "Taming Metal-Electrolyte Interface via Two-Dimensional Organic Metal Chalcogenide Colloids for Anode-Free Sodium Metal Batteries"
+ },
  "10.1038/s41467-026-76513-4": {
   "digest_date": "2026-09-03",
   "journal": "Nature Communications",
@@ -154,14 +354,34 @@
   "journal": "Nature Communications",
   "title": "Additive strongly-coordinated solvation structure towards high-voltage 600 Wh/kg-class lithium metal pouch cell"
  },
+ "10.1038/s41467-026-78955-2": {
+  "digest_date": "2026-11-30",
+  "journal": "Nature Communications",
+  "title": "Nanofriction strengthened mechanically adaptive electrolytes for safe lithium metal batteries"
+ },
+ "10.1038/s41560-026-02172-w": {
+  "digest_date": "2026-11-30",
+  "journal": "Nature Energy",
+  "title": "Contouring mitigates voiding at the lithium/ceramic electrolyte interface on discharging solid-state batteries"
+ },
  "10.1039/d6ee02577c": {
   "digest_date": "2026-09-03",
   "journal": "Energy & Environmental Science",
   "title": "An all-molecular-ferroelectric composite electrolyte couples spontaneous polarization with competitive coordination for durable nickel-rich solid-state lithium metal batteries"
  },
+ "10.1039/d6ee05384j": {
+  "digest_date": "2026-11-30",
+  "journal": "Energy & Environmental Science",
+  "title": "Multi-Anion Competitive Solvation: Unlocking Wide-Temperature Anode-Free Sodium Metal Batteries"
+ },
  "10.1039/d6ee05502h": {
   "digest_date": "2026-09-03",
   "journal": "Energy & Environmental Science",
   "title": "Understanding Interfacial Chemistries of LiPF6-Asymmetrically Fluorinated Glyme Ether Electrolytes for High-Voltage Lithium Metal Batteries"
+ },
+ "10.1039/d6ee07003e": {
+  "digest_date": "2026-11-30",
+  "journal": "Energy & Environmental Science",
+  "title": "Anode-free configurations through separator-mediated interfacial regulation for practical sodium metal batteries"
  }
 }
